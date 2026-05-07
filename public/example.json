@@ -1,0 +1,26 @@
+{
+    "root": {
+        "name": "i0",
+        "type": "loop",
+        "extra": "for i in 0..15",
+        "children": [
+            {
+                "name": "state155",
+                "type": "state",
+                "extra": "r[(..)],\nw[(..)]"
+            },
+            {
+                "name": "state156",
+                "type": "state",
+                "extra": "r[(..)],\nw[(..)]"
+            }
+        ]
+    },
+    "edges": [
+        {
+            "source": "state155",
+            "target": "state155",
+            "extra": "(< = >)"
+        }
+    ]
+}
